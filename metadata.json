@@ -1,0 +1,6 @@
+{
+  "name": "OBD Performance",
+  "description": "An OBDII performance dashboard displaying real-time speed, RPM, load, boost pressure, system health, diagnostic logs, and fault codes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
